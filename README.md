@@ -62,7 +62,7 @@ bcrypt.js
 Database
 
 MongoDB Atlas
-
+```
 📂 Project Structure
 ecommerce-platform/
 │
@@ -86,7 +86,7 @@ ecommerce-platform/
 │   └── package.json
 │
 └── README.md
-
+```
 ⚙️ Installation & Setup
 1️⃣ Clone the Repository
 git clone https://github.com/your-username/mern-ecommerce.git
